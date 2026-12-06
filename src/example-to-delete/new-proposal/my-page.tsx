@@ -76,7 +76,7 @@ export default function NewProposal5Page({ initialTasks, serverSlot }: NewPropos
                     Dinou
                   </span>
                   <span className="text-[11px] font-sans font-medium text-slate-400 group-hover:text-slate-600 transition-colors">
-                    v10.0.12
+                    v10.0.13
                   </span>
                 </div>
                 <svg
