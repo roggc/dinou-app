@@ -29,8 +29,9 @@ export default function Layout({ children }: LayoutProps) {
         <link rel="manifest" href="/site.webmanifest" />
         <link href="/styles.css" rel="stylesheet" precedence="default" />
       </head>
-      {/* you may want to edit the className */}
-      <body className="bg-slate-900 min-h-screen text-slate-100">{children}</body>
+      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+        {children}
+      </body>
     </html>
   );
 }
