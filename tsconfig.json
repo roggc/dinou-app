@@ -20,6 +20,7 @@
   },
   "include": [
     "src",
+    "dinou.config.ts",
     "dinou-env.d.ts",
     ".dinou/types/**/*.d.ts"
   ]
